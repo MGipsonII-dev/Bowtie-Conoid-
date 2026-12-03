@@ -8,7 +8,7 @@
 ## Definition
 The **Bowtie Conoid** (also known as the **Gipson Bowtie Conoid** or **Double-Pinched Conoid**) is a self-intersecting, ruled quartic surface in 3D space defined by the equation:
 
-$$z = \pm w\sqrt{a^2 - x^2} \quad (w \neq 0, \; |x| \leq a)$$
+$$z = \pm w\sqrt{a^2 - x^2} \quad (w \neq 0, |x| \leq a)$$
 
 It arises as a 3D cross-section of the six-variable rational hypersurface:
 
