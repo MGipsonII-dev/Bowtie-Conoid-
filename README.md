@@ -1,8 +1,7 @@
 # Bowtie Conoid
 **Author:** Marty Gipson  
 **Date:** December 2, 2026  
-[![DOI](https://zenodo.org)](https://doi.org)
-  
+[![DOI](https://zenodo.org/badge/github/1481587611.svg)](https://doi.org/10.5281/zenodo.24768784)
 
 ![The Bowtie Conoid](Bowtie%20Conoid%20hero.png)
 
