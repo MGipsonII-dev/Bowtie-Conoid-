@@ -39,6 +39,11 @@ Increasing $R^2$ from $10$ to $100$ stretches the vertical slope parameter $a$ f
 * [6D Whole Shape as $\rho$-Slices ($R^2 = 100$)](x%C2%B2%20%2B%20y%C2%B2%20%2B%20z%C2%B2_w%C2%B2%20%2B%20v%C2%B2%20%2B%20u%C2%B2%20%3D%2010%C2%B2%2C%20whole%20shape%20as%20%CF%81-slices.png)
 * [The $(w, z)$ Slope View ($R^2 = 100$)](x%C2%B2%20%2B%20y%C2%B2%20%2B%20z%C2%B2_w%C2%B2%20%2B%20v%C2%B2%20%2B%20u%C2%B2%20%3D%2010%C2%B2%2C%20the%20(w%2C%20z)%20view.png)
 
+## Full 3D Orbit Animation
+
+https://github.com/MGipsonII-dev/Bowtie-Conoid-/raw/main/Bowtie%20Conoid%20loop%20video%20v3%20%E2%80%94%20hero%20conoid%2C%20full%20orbit.mp4
+
+
 ## Full Research Note
 * **[Read the Full PDF Write-Up](Six-variable%20equation%20write-up%20(PDF%2C%20corrected).pdf)**
 
