@@ -43,5 +43,4 @@ Increasing $R^2$ from $10$ to $100$ stretches the vertical slope parameter $a$ f
 * **[Read the Full PDF Write-Up](Six-variable%20equation%20write-up%20(PDF%2C%20corrected).pdf)**
 
 ## Citation
-> Gipson, M. (2026). *A Six-Variable Hypersurface with a Rational Term (Bowtie Conoid)* (v1.0.0). Zenodo. https://doi.org
-
+> Gipson, M. (2026). *A Six-Variable Hypersurface with a Rational Term (Bowtie Conoid)* (v1.0.0). (https://zenodo.org/badge/github/1481587611.svg)](https://doi.org/10.5281/zenodo.24768784)
