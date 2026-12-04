@@ -23,7 +23,7 @@ Looking down each axis reveals how a single equation produces completely differe
 
 ## Key Geometric Properties
 * **Pinched Double-Sheet:** Consists of two symmetrical sheets ($+w$ and $-w$) that flare outward infinitely in $w$ and $z$ while remaining strictly bounded between $x = -a$ and $x = +a$.
-* **Central Crease & Pinch Points:** The two sheets cross through each other along the $x$-axis ($w = 0, z = 0$ in the limit) and pinch shut at the two endpoints $(x = \pm a, w = 0, z = 0)$, forming a twisted bowtie silhouette.
+* **Central Crease & Pinch Points:** The two sheets cross through each other along the $x$-axis ($w = 0, z = 0$ in the limit) and pinch shut along the two boundary lines $(x = \pm a, z = 0)$, where $w$ runs free and the two sheets coincide, forming a twisted bowtie silhouette.
 * **Ruled Structure:** Every slice at a fixed $x$ forms a pair of intersecting straight lines ($z = \pm m \cdot w$) whose slope $m = \sqrt{a^2 - x^2}$ rocks smoothly from $0$ at the pinched ends to a maximum of $a$ at the center.
 
 ![The Bowtie Conoid — ruled wireframe](Bowtie%20Conoid%20ruled%20wireframe.png)
